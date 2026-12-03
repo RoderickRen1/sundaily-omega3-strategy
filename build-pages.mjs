@@ -52,6 +52,7 @@ const shell=(route,relative)=>`<!doctype html>
 `;
 
 for(const route of Object.values(routes)){
+  if(route.id==='top')continue; // 首页与家庭补给主线由 build_focus.py 生成
   const dir=route.path||'.';
   await mkdir(dir,{recursive:true});
   await writeFile(dir+'/index.html',shell(route,route.path?'../'.repeat(route.path.split('/').length):'./'));

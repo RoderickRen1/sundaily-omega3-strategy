@@ -3,50 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#211b16">
-  <meta name="description" content="圣迪乐消费者经营战略平台。探索会员战略体系、转化与周期购深化及交互实验室。">
-  <meta property="og:title" content="首页 · SUNDaily Membership">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="description" content="圣迪乐会员运营：用需求事件驱动的方法，以 Rhythm 家庭补给与补货提醒经营家庭消耗周期。">
+  <meta property="og:title" content="家里的鸡蛋，还够吃吗？ · SUNDaily">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://roderickren1.github.io/sundaily-omega3-strategy/">
   <meta property="og:image" content="https://roderickren1.github.io/sundaily-omega3-strategy/assets/hero-egg.jpg">
   <link rel="canonical" href="https://roderickren1.github.io/sundaily-omega3-strategy/">
-  <title>圣迪乐消费者经营战略平台 | SUNDaily Membership</title>
+  <title>家里的鸡蛋，还够吃吗？ | 圣迪乐 SUNDaily 家庭补给</title>
   <link rel="icon" href="./assets/mark.svg">
-  <link rel="stylesheet" href="./style.css?v=8">
-  <link rel="stylesheet" href="./strategy-v2.css?v=8">
-  <link rel="stylesheet" href="./growth-conversion.css?v=8">
-  <link rel="stylesheet" href="./experience-lab.css?v=8">
-  <link rel="stylesheet" href="./growth-lab.css?v=8">
-  <link rel="stylesheet" href="./growth-workbenches.css?v=8">
-  <link rel="stylesheet" href="./keynote.css?v=1">
-  <link rel="stylesheet" href="./platform.css?v=1">
-  <script type="module" src="./app.js?v=10"></script>
+  <link rel="stylesheet" href="./focus.css?v=2">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" src="./focus.js?v=2"></script>
 </head>
-<body>
+<body data-next="./kidswant/">
   <a class="skip" href="#main">跳至主内容</a>
-  <header class="site-header">
-    <div class="nav-shell">
-      <a class="brand" href="./"><img src="./assets/mark.svg" width="33" height="33" alt=""><strong>SUNDaily</strong></a>
-      <nav class="platform-nav" aria-label="全站导航" id="nav">
-        <a href="./">首页</a><a href="./v1/">V1.0 <span>战略体系</span></a><a href="./v2/">V2.0 <span>经营深化</span></a>
-      </nav>
-      <div class="nav-actions"><button id="present" type="button" class="button button-small">汇报模式</button><button id="menu-button" type="button" class="button button-small" aria-expanded="false" aria-controls="mobile-nav" hidden>章节目录</button></div>
+  <header class="f-header">
+    <div class="wrap">
+      <a class="f-brand" href="./"><img src="./assets/mark.svg" alt="" width="30" height="30">SUNDaily<small>家庭补给</small></a>
+      <nav class="f-nav" aria-label="主线导航"><a href="./" aria-current="page">首页</a><a href="./kidswant/"><small>01</small>孩子王启示</a><a href="./rhythm/"><small>02</small>Rhythm 产品</a><a href="./mechanism/"><small>03</small>补货机制</a><a href="./validation/"><small>04</small>验证路径</a></nav>
+      <a class="f-archive" href="./archive/">战略底座存档</a>
     </div>
-    <nav id="mobile-nav" class="mobile-nav" aria-label="当前工作空间目录" hidden></nav>
-    <div class="progress-track" aria-hidden="true"><div id="reading-progress"></div></div>
   </header>
-  <noscript><p class="wrap">请启用 JavaScript 以使用战略工作空间的交互内容。</p></noscript>
-  <div id="platform" class="platform-layout"><aside id="workspace-nav" hidden></aside><main id="main" tabindex="-1"><div id="chapters"></div></main></div>
-  <footer class="site-footer"><div class="wrap"><span>圣迪乐 Omega-3 · 战略展示与交互原型</span><a href="./">返回首页</a></div></footer>
-  <div id="present-controls" class="present-controls" role="group" aria-label="汇报控制" hidden>
-    <div class="present-position"><strong>汇报模式</strong><select id="slide-jump" aria-label="当前章节与跳转"></select><output id="slide-label" aria-label="章节进度" aria-live="polite"></output></div>
-    <div class="present-actions">
-      <button type="button" class="button button-small" id="prev-slide">上一章</button><button type="button" class="button button-small" id="next-slide">下一章</button>
-      <button type="button" class="button button-small" id="fullscreen">全屏</button><button type="button" class="button button-small" id="exit-present">退出汇报</button>
+  <main id="main" class="f-main" tabindex="-1">
+    <div class="wrap">
+      <section class="hero">
+        <div class="reveal">
+          <p class="eyebrow"><span>SUNDaily Omega-3</span><span>会员经营</span></p>
+          <h1>家里的鸡蛋，<br><span class="yolk">还够吃吗？</span></h1>
+          <p class="lead">圣迪乐会员运营的下一步：不在品牌想卖货时推送，而在<strong>家庭鸡蛋快吃完时</strong>出现，替家庭省掉“想起来、去买、再挑选”的麻烦。<br>这和孩子王“需求事件驱动”的会员经营方法，异曲同工。</p>
+          <div class="hero-actions">
+            <a class="btn btn--solid" href="./rhythm/">看产品 Rhythm →</a>
+            <a class="btn btn--ghost" href="./kidswant/">看孩子王同构逻辑</a>
+          </div>
+        </div>
+        <div class="hero-stage reveal" id="ring-demo">
+          <div class="ring-wrap">
+            <svg class="ring" viewBox="0 0 340 340" aria-hidden="true">
+              <circle class="track" cx="170" cy="170" r="150"/>
+              <circle class="used" cx="170" cy="170" r="150"/>
+              <circle class="window" cx="170" cy="170" r="128"/>
+            </svg>
+            <div class="ring-center">
+              <img src="./assets/hero-egg.jpg" alt="" width="1280" height="1280">
+              <div class="ring-readout" aria-live="polite">
+                <small id="ring-label">预计补货窗口</small>
+                <strong id="ring-days">第 8–10 天</strong>
+                <small id="ring-stock">30 枚装 · 3 人家庭</small>
+              </div>
+            </div>
+          </div>
+          <div class="ring-legend"><span><i style="background:var(--yolk)"></i>家中剩余鸡蛋</span><span><i style="background:var(--cocoa)"></i>建议提醒窗口</span></div>
+          <div class="people" role="group" aria-label="家庭食用人数"><span>家里几口人吃蛋？</span>
+            <button type="button" data-people="1" aria-pressed="false">1</button><button type="button" data-people="2" aria-pressed="false">2</button><button type="button" data-people="3" aria-pressed="true">3</button><button type="button" data-people="4" aria-pressed="false">4</button><button type="button" data-people="5" aria-pressed="false">5+</button>
+          </div>
+          <div class="notice" id="ring-notice" aria-hidden="true">
+            <img src="./assets/mark.svg" alt="">
+            <b>家里的鸡蛋，还够吃吗？</b>
+            <p id="notice-text">按 3 人家庭食用估计，剩余约 6 枚。</p>
+            <div class="row"><span>正好需要</span><span>还有库存</span><span>已经买了</span></div>
+          </div>
+          <p class="model-note">演示模型：30 枚装 · 每人每日约 0.9 枚 · 预留 2 天配送 · 非经营数据</p>
+        </div>
+      </section>
+      <section class="block reveal">
+        <div class="block-head"><h2>一条主线，四页讲清</h2></div>
+        <div class="grid g4"><a class="card" href="./kidswant/"><span class="num">01</span><h3>孩子王启示</h3><p>孩子王经营“成长事件”，圣迪乐经营“消耗事件”。同一种经营方法，不同资产结构。</p><span class="go">进入 →</span></a><a class="card card--yolk" href="./rhythm/"><span class="num">02</span><h3>Rhythm 家庭补给</h3><p>提醒 → 一键复购 → 弹性周期购 → 长期家庭补给，由消费者自己选。</p><span class="go">进入 →</span></a><a class="card" href="./mechanism/"><span class="num">03</span><h3>补货提醒机制</h3><p>7 步闭环：在对的时刻出现，在不需要时保持安静。</p><span class="go">进入 →</span></a><a class="card" href="./validation/"><span class="num">04</span><h3>验证路径</h3><p>首购会员小规模对照：按消耗节点提醒 vs 固定日期触达。</p><span class="go">进入 →</span></a></div>
+      </section>
+      <section class="block reveal"><p class="insight"><span>孩子王经营<em>成长事件</em>，圣迪乐经营<em>消耗事件</em>：不是在想卖东西时找到用户，而是在用户需要时出现。</span></p></section>
+      <nav class="pager" aria-label="翻页">
+      
+      <a class="next" href="./kidswant/"><span>下一页 →</span><strong>孩子王启示</strong></a>
+    </nav>
     </div>
-    <p id="present-shortcuts" class="present-shortcuts">← / → 切换章节 · Esc 退出汇报</p>
-    <p id="present-feedback" class="present-feedback" role="status" hidden>无法启用全屏，仍可继续汇报。</p>
-  </div>
-  <dialog id="detail-dialog" aria-labelledby="dialog-title"><header><p class="eyebrow">行业机制参考</p><form method="dialog"><button class="button button-small" aria-label="关闭案例详情">关闭</button></form></header><div id="dialog-body"></div></dialog>
+  </main>
+  <footer class="f-footer"><div class="wrap"><span>圣迪乐 Omega-3 · 会员经营方案原型 · 孩子王数据标注来源，圣迪乐部分为内部假设</span><span><kbd>←</kbd> <kbd>→</kbd> 翻页</span></div></footer>
 </body>
 </html>
